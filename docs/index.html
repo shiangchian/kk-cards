@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KK 單字卡</title>
+<meta name="description" content="貼一篇英文文章，做成有 KK 音標、例句和小考的單字卡。音標查自字典，不是 AI 猜的。">
+<meta name="theme-color" content="#1f4fa3">
+<meta property="og:title" content="KK 單字卡">
+<meta property="og:description" content="貼一篇英文文章，做成有 KK 音標、例句和小考的單字卡。">
+<meta property="og:image" content="https://shiangchian.github.io/kk-cards/share.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+:root { --desk: #1f4fa3; --card: #ffffff; --ink: #1c2a45; --soft: #54647f; --rule: #c9d6e8; --line: #d9534a; --pale: #dfe7f1; color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--ink); background: var(--pale); font: 400 18px/1.7 "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif; }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(34px, 7.4vw, 56px); line-height: 1.18; text-wrap: balance; }
+h2 { font-size: 26px; line-height: 1.3; }
+a { color: var(--desk); }
+.top { background: var(--desk); color: #fff; }
+.top > div { max-width: 1040px; margin: 0 auto; padding: 48px 20px 56px; display: grid; gap: 36px; grid-template-columns: minmax(0, 1fr) 372px; align-items: center; }
+.words { display: grid; gap: 18px; }
+.kk { font: 700 clamp(25px, 5.4vw, 38px)/1.5 "Lucida Sans Unicode", "Segoe UI", "Noto Sans", system-ui, sans-serif; color: #cfe0ff; overflow-wrap: anywhere; }
+.phone { justify-self: center; width: 100%; max-width: 372px; height: 640px; border: 0; border-radius: 22px; background: var(--pale); box-shadow: 0 0 0 8px #163a7a; }
+main { max-width: 860px; margin: 0 auto; padding: 56px 20px 72px; display: grid; gap: 52px; }
+main, section { grid-template-columns: minmax(0, 1fr); }
+section { display: grid; gap: 16px; }
+.soft { color: var(--soft); }
+button, .button { font: inherit; font-weight: 600; min-height: 48px; padding: 6px 18px; border-radius: 10px; border: 2px solid var(--rule); color: var(--ink); background: var(--card); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+button[aria-selected="true"] { background: var(--desk); border-color: var(--desk); color: #fff; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--line); outline-offset: 2px; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; }
+pre { margin: 0; padding: 14px 16px; overflow-x: auto; background: var(--ink); color: #e4edff; border-radius: 10px; font: 15px/1.7 ui-monospace, Menlo, Consolas, monospace; }
+.card { background: linear-gradient(var(--line), var(--line)) 0 30px / 100% 2px no-repeat, var(--card); border-radius: 12px; padding: 44px 18px 16px; }
+table { width: 100%; border-collapse: collapse; }
+td, th { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+td:nth-child(2), td:nth-child(3) { font-family: "Lucida Sans Unicode", "Segoe UI", "Noto Sans", system-ui, sans-serif; }
+@media (max-width: 860px) { .top > div { grid-template-columns: minmax(0, 1fr); padding-top: 36px; } }
+</style>
+</head>
+<body>
+<div class="top"><div>
+  <div class="words">
+    <p class="kk">[ˋvɛdʒtəbḷ] [ˋpeʃəns]</p>
+    <h1>貼一篇英文，做成會考你的單字卡</h1>
+    <p>有 KK 音標、中文意思、例句和發音。記得的字隔幾天再出現，忘記的字當天再練。</p>
+    <p>這就是做好的成品，直接翻翻看。</p>
+  </div>
+  <iframe class="phone" src="demo.html" title="夜市撈金魚單字卡"></iframe>
+</div></div>
+<main>
+<section>
+  <h2>音標查字典，不用猜的</h2>
+  <p>AI 憑記憶寫音標，有時候會寫錯。這裡的音標來自十一萬八千字的美式發音字典，再換成台灣課本的 KK 寫法。</p>
+  <div class="card"><table>
+    <tr><th>單字</th><th>這裡</th><th>直接轉換常見的寫法</th></tr>
+    <tr><td>happy</td><td>[ˋhæpɪ]</td><td>[ˋhæpi]</td></tr>
+    <tr><td>apple</td><td>[ˋæpḷ]</td><td>[ˋæpəl]</td></tr>
+    <tr><td>garden</td><td>[ˋgɑrdṇ]</td><td>[ˋgɑrdən]</td></tr>
+    <tr><td>market</td><td>[ˋmɑrkɪt]</td><td>[ˋmɑrkət]</td></tr>
+  </table></div>
+  <p class="soft">字典沒有的字，卡片上會寫「音標未經字典核對」。read、tear 這種有兩種唸法的字，會依照文章裡的意思選。</p>
+</section>
+<section>
+  <h2>裝到你在用的 AI</h2>
+  <div class="row tabs" role="tablist"></div>
+  <div id="how"></div>
+  <p>裝好後貼上文章，這樣說：「把這篇做成單字卡，國中程度，要有 KK 音標。」</p>
+  <p>做好的是一個網頁檔，可以傳到手機、印出來，也能匯出到 Anki 和 Quizlet。</p>
+</section>
+<p class="soft"><a href="https://github.com/shiangchian/kk-cards">GitHub 原始碼</a>，MIT 授權。發音資料來自 <a href="https://github.com/cmusphinx/cmudict">CMU 發音字典</a>。覺得哪個音標怪怪的，請<a href="https://github.com/shiangchian/kk-cards/issues">告訴我</a>。</p>
+</main>
+<script>
+(() => {
+  const NAME = "kk-cards", WAYS = {
+    "Claude Code": `claude plugin marketplace add shiangchian/${NAME}\nclaude plugin install ${NAME}@${NAME}`,
+    "ChatGPT Codex": `codex plugin marketplace add shiangchian/${NAME}\ncodex plugin add ${NAME}@${NAME}`,
+    "Gemini CLI": `gemini extensions install https://github.com/shiangchian/${NAME}`
+  };
+  const tabs = document.querySelector(".tabs"), how = document.querySelector("#how");
+  const pick = name => { tabs.innerHTML = Object.keys(WAYS).map(n => `<button role="tab" aria-selected="${n === name}">${n}</button>`).join(""); how.innerHTML = `<pre>${WAYS[name]}</pre>`; };
+  tabs.addEventListener("click", e => { if (e.target.closest("button")) pick(e.target.textContent); });
+  pick("Claude Code");
+})();
+</script>
+</body>
+</html>

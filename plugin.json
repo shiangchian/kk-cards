@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kk-cards",
+  "version": "1.0.0",
+  "description": "Turn an English article into study cards for Taiwanese learners: KK phonetics from a dictionary, Traditional Chinese meanings, a quiz and spaced review.",
+  "author": {
+    "name": "shiangchian",
+    "url": "https://github.com/shiangchian"
+  },
+  "homepage": "https://github.com/shiangchian/kk-cards",
+  "repository": "https://github.com/shiangchian/kk-cards",
+  "license": "MIT",
+  "keywords": [
+    "vocabulary",
+    "flashcards",
+    "kk-phonetics",
+    "english-learning",
+    "spaced-repetition",
+    "taiwan",
+    "zh-tw"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "KK Cards",
+        "shortDescription": "English articles into KK phonetics word cards",
+        "longDescription": "Paste an English article or a word list and get one page for your phone, with flip cards, a quiz, spaced review and sound. The KK phonetics come from a dictionary of 118,000 words, not from a guess.",
+        "developerName": "shiangchian",
+        "category": "Education",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://github.com/shiangchian/kk-cards",
+        "privacyPolicyURL": "https://github.com/shiangchian/kk-cards/blob/main/PRIVACY.md",
+        "defaultPrompt": [
+          "把這篇英文文章做成單字卡，要有 KK 音標和小考。",
+          "Look up the KK phonetics of patience and vegetable.",
+          "用這 15 個單字做一份國中程度的單字卡。"
+        ],
+        "brandColor": "#1f4fa3",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

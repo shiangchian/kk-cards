@@ -1,0 +1,17 @@
+{
+  "name": "kk-cards",
+  "owner": {
+    "name": "shiangchian"
+  },
+  "metadata": {
+    "description": "English articles into KK phonetics word cards"
+  },
+  "plugins": [
+    {
+      "name": "kk-cards",
+      "source": "./",
+      "description": "Turn an English article into study cards for Taiwanese learners: KK phonetics from a dictionary, Traditional Chinese meanings, a quiz and spaced review.",
+      "category": "education"
+    }
+  ]
+}

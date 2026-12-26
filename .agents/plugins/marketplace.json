@@ -1,0 +1,20 @@
+{
+  "name": "kk-cards",
+  "interface": {
+    "displayName": "KK Cards"
+  },
+  "plugins": [
+    {
+      "name": "kk-cards",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    }
+  ]
+}

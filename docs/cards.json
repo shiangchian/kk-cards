@@ -1,0 +1,15 @@
+{ "title": "夜市撈金魚", "source": "一篇介紹台灣夜市的短文",
+  "cards": [
+    { "word": "stroll", "part": "動詞", "meaning": "散步、閒逛", "note": "慢慢走，沒有急著去哪裡。", "sentence": "Families stroll past rows of bright stalls, and the smell of grilled squid fills the air.", "example": "We stroll in the park after dinner.", "translation": "我們晚餐後在公園散步。" },
+    { "word": "stall", "part": "名詞", "meaning": "攤位", "sentence": "The owner, Mr. Lin, has run this stall for thirty years.", "example": "This stall sells fruit.", "translation": "這個攤位賣水果。" },
+    { "word": "grill", "part": "動詞", "meaning": "用火烤", "forms": ["grilled"], "sentence": "Families stroll past rows of bright stalls, and the smell of grilled squid fills the air.", "example": "Dad is grilling fish outside.", "translation": "爸爸正在外面烤魚。" },
+    { "word": "squid", "part": "名詞", "meaning": "魷魚、烏賊", "example": "I had squid soup for lunch.", "translation": "我午餐喝了魷魚湯。" },
+    { "word": "crouch", "part": "動詞", "meaning": "蹲下", "sentence": "At one corner, children crouch around a shallow pool.", "example": "I crouched down to tie my shoe.", "translation": "我蹲下來綁鞋帶。" },
+    { "word": "shallow", "part": "形容詞", "meaning": "淺的", "note": "相反詞是 deep（深的）。", "sentence": "At one corner, children crouch around a shallow pool.", "example": "The river is shallow here.", "translation": "這裡的河水很淺。" },
+    { "word": "scoop", "part": "動詞", "meaning": "舀起、撈起", "sentence": "Each child holds a thin paper net and tries to scoop up a goldfish before the paper tears.", "example": "She scooped some rice into a bowl.", "translation": "她舀了一些飯到碗裡。" },
+    { "word": "tear", "kk": "tɛr", "part": "動詞", "meaning": "撕破、破掉", "note": "唸 [tɪr] 時是名詞「眼淚」。", "forms": ["tears", "tore"], "sentence": "Each child holds a thin paper net and tries to scoop up a goldfish before the paper tears.", "example": "Be careful, or the bag will tear.", "translation": "小心，不然袋子會破掉。" },
+    { "word": "patience", "part": "名詞", "meaning": "耐心", "sentence": "\"The trick is patience,\" he says.", "example": "Fishing takes patience.", "translation": "釣魚需要耐心。" },
+    { "word": "bargain", "part": "動詞", "meaning": "殺價、討價還價", "sentence": "Some visitors bargain over the price, but most are happy to pay a few coins for a moment of fun.", "example": "He bargained for a lower price.", "translation": "他殺價，想要便宜一點。" },
+    { "word": "fade", "part": "動詞", "meaning": "漸漸消失、變淡", "sentence": "By midnight the crowd fades, and the vendors slowly pack up their tables.", "example": "The music faded away.", "translation": "音樂漸漸聽不到了。" },
+    { "word": "vendor", "part": "名詞", "meaning": "小販、攤販", "forms": ["vendors"], "sentence": "By midnight the crowd fades, and the vendors slowly pack up their tables.", "example": "The vendor gave me an extra orange.", "translation": "攤販多送我一顆柳丁。" }
+  ] }

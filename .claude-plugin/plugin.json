@@ -1,0 +1,22 @@
+{
+  "name": "kk-cards",
+  "version": "1.0.0",
+  "description": "Turn an English article into study cards for Taiwanese learners: KK phonetics from a dictionary, Traditional Chinese meanings, a quiz and spaced review.",
+  "author": {
+    "name": "shiangchian",
+    "url": "https://github.com/shiangchian"
+  },
+  "homepage": "https://github.com/shiangchian/kk-cards",
+  "repository": "https://github.com/shiangchian/kk-cards",
+  "license": "MIT",
+  "keywords": [
+    "vocabulary",
+    "flashcards",
+    "kk-phonetics",
+    "english-learning",
+    "spaced-repetition",
+    "taiwan",
+    "zh-tw"
+  ],
+  "displayName": "KK Cards"
+}
